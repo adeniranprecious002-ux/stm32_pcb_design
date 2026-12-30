@@ -6,7 +6,7 @@ A compact 2-layer board that combines an STM32F103 microcontroller, a 6-axis IMU
 
 Designed by Precious Adeniran (MSECE, Carnegie Mellon University Africa).
 
-![3D render, top](docs/STM32_DESIGN_3D.png)
+![3D render, top](docs/pcb_3d_1.png)
 
 ## Features
 
