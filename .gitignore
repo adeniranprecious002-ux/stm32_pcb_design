@@ -1,0 +1,25 @@
+# KiCad local files
+*.kicad_prl
+*.lck
+*.kicad_pcb.lck
+*.kicad_sch.lck
+
+# Backups and history
+.history/
+_restore_backup_*/
+*-backups/
+*.bak
+*.tmp
+
+# Legacy generated files
+*-cache.lib
+*-rescue.lib
+
+# Generated reports
+ERC.rpt
+*-drl.rpt
+report.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
